@@ -239,3 +239,14 @@ checkpoints/
 # Local project files
 .DS_Store
 Thumbs.db
+
+# Local model and executable
+chez_model.json
+stockfish.exe
+
+# Private development files
+dev log.py
+
+# Temporary folders
+temp utils/
+older models/

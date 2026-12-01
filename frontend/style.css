@@ -1,0 +1,80 @@
+body{
+    background-color:lightblue;
+    
+}
+* {
+    box-sizing: border-box; 
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+main {
+    display: flex;
+    gap: 20px;
+}
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+#sidebar {
+    flex: 1;
+
+}
+
+#game {
+    flex: 5;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 10px;
+
+}
+
+#explorer {
+    flex: 2;
+}
+
+#chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+}
+.square {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+
+
+}
+.square img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+
+}
+
+#chessboard {
+    display: grid;
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8, 60px);
+    width: 480px;
+    height: 480px;
+
+}
+
+.light {
+    background-color: #e8edf2;
+}
+.dark {
+    background-color: #315779;
+}
+
+.selected {
+    outline: 4px solid yellow;
+    outline-offset: -4px;
+}
